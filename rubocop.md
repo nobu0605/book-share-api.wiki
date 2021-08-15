@@ -1,4 +1,5 @@
 Install ruby-rubocop to VScode.<br/>
+https://marketplace.visualstudio.com/items?itemName=misogi.ruby-rubocop<br/>
 <br/>
 Set these codes in settings.json of VScode.<br/>
 `  "editor.defaultFormatter": "esbenp.prettier-vscode",`<br/>
