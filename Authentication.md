@@ -1,4 +1,4 @@
-Install libraries<br/>
+## Install libraries<br/>
 <br/>
 Gemfile<br/>
 gem 'devise'<br/>
@@ -15,6 +15,7 @@ In this case, I removed nickname column and changed name to username.<br/>
 <br/>
 `rails db:migrate`<br/>
 
+## Edit devise_token_auth.rb
 config.change_headers_on_each_request = false # uncomment and change true to false<br/>
 
 config.token_lifespan = 2.weeks # uncomment<br/>
