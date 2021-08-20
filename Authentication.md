@@ -16,7 +16,7 @@ In this case, I removed nickname column and changed name to username.<br/>
 `rails db:migrate`<br/>
 
 ## Edit devise_token_auth.rb
-・uncomment and change true to false
+・uncomment and change true to false<br/>
 config.change_headers_on_each_request = false<br/>
 
 ・uncomment<br/>
