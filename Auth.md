@@ -4,3 +4,11 @@ Gemfile<br/>
 gem 'devise'<br/>
 gem 'devise_token_auth'<br/>
 gem 'rack-cors'<br/>
+<br/>
+Install devise<br/>
+`rails g devise:install`<br/>
+<br/>
+`rails g devise_token_auth:install User auth`<br/>
+<br/>
+Remove unnecessary columns or changes in the migration file.<br/>
+In this case, I removed nickname column and changed name to username.<br/>
