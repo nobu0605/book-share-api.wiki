@@ -19,7 +19,7 @@ config.change_headers_on_each_request = false # uncomment and change true to fal
 
 config.token_lifespan = 2.weeks # uncomment<br/>
 
-# uncomment<br/>
+uncomment<br/>
 config.headers_names = {:'access-token' => 'access-token',<br/>
                         :'client' => 'client',<br/>
                         :'expiry' => 'expiry',<br/>
