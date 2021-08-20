@@ -34,6 +34,22 @@ class ApplicationController < ActionController::API<br/>
   include DeviseTokenAuth::Concerns::SetUserByToken<br/>
 end<br/>
 
+## Edit routes.rb<br/>
+Rails<br/>
+    .application<br/>
+    .routes<br/>
+    .draw do<br/>
+        namespace :api do<br/>
+            mount_devise_token_auth_for "User",<br/>
+                                        at: "auth",<br/>
+                                        controllers: {<br/>
+                                            registrations:<br/>
+                                                "api/auth/registrations"<br/>
+                                        }<br/>
+            get "get_users/", to: "users#get_users"<br/>
+        end<br/>
+    end<br/>
+
 ## Authentication for controller
 If you want to add authentication to a controller, you need to write `before_action :authenticate_api_user!`<br/>
 https://qiita.com/tu-kun/items/38cb953df0d6c2c7167c
