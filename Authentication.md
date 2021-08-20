@@ -14,3 +14,5 @@ Remove unnecessary columns or changes in the migration file.<br/>
 In this case, I removed nickname column and changed name to username.<br/>
 <br/>
 `rails db:migrate`<br/>
+
+If you want to add authentication to a controller, you need to `before_action :authenticate_api_user!`
