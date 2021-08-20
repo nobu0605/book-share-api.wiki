@@ -29,6 +29,11 @@ config.headers_names = {:'access-token' => 'access-token',<br/>
                         :'uid' => 'uid',<br/>
                         :'token-type' => 'token-type' }<br/>
 
+## Edit application_controller.rb<br/>
+class ApplicationController < ActionController::API<br/>
+  include DeviseTokenAuth::Concerns::SetUserByToken<br/>
+end<br/>
+
 ## Authentication for controller
 If you want to add authentication to a controller, you need to write `before_action :authenticate_api_user!`<br/>
 https://qiita.com/tu-kun/items/38cb953df0d6c2c7167c
