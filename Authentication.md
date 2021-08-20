@@ -15,5 +15,16 @@ In this case, I removed nickname column and changed name to username.<br/>
 <br/>
 `rails db:migrate`<br/>
 
+config.change_headers_on_each_request = false # uncomment and change true to false<br/>
+
+config.token_lifespan = 2.weeks # uncomment<br/>
+
+# uncomment<br/>
+config.headers_names = {:'access-token' => 'access-token',<br/>
+                        :'client' => 'client',<br/>
+                        :'expiry' => 'expiry',<br/>
+                        :'uid' => 'uid',<br/>
+                        :'token-type' => 'token-type' }<br/>
+
 If you want to add authentication to a controller, you need to write `before_action :authenticate_api_user!`<br/>
 https://qiita.com/tu-kun/items/38cb953df0d6c2c7167c
