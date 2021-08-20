@@ -37,7 +37,7 @@ end<br/>
 ## Edit routes.rb<br/>
 Add `api/auth/registrations`.<br/>
 
-Reference<br/>
+## Reference<br/>
 https://qiita.com/mtoyopet/items/076b623ac72f4f83c5f6<br/>
 
 ## Authentication for controller
