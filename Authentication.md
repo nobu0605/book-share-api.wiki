@@ -16,11 +16,12 @@ In this case, I removed nickname column and changed name to username.<br/>
 `rails db:migrate`<br/>
 
 ## Edit devise_token_auth.rb
-config.change_headers_on_each_request = false # uncomment and change true to false<br/>
-
-config.token_lifespan = 2.weeks # uncomment<br/>
-
-uncomment<br/>
+・uncomment and change true to false
+config.change_headers_on_each_request = false<br/>
+・uncomment<br/>
+config.token_lifespan = 2.weeks<br/>
+<br/>
+・uncomment<br/>
 config.headers_names = {:'access-token' => 'access-token',<br/>
                         :'client' => 'client',<br/>
                         :'expiry' => 'expiry',<br/>
