@@ -43,3 +43,6 @@ https://qiita.com/mtoyopet/items/076b623ac72f4f83c5f6<br/>
 ## Authentication for controller
 If you want to add authentication to a controller, you need to write `before_action :authenticate_api_user!`<br/>
 https://qiita.com/tu-kun/items/38cb953df0d6c2c7167c
+
+## Expose headers
+https://qiita.com/minatatsu/items/2e29471e876f47b94d00
