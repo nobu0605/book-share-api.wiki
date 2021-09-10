@@ -1,3 +1,4 @@
+## Set up
 Create an app on Heroku.<br/>
 
 Set up ClearDB MySQL.<br/>
@@ -12,3 +13,7 @@ It takes much time(more than 30 minutes)<br/>
 `heroku container:push web`<br/>
 
 `heroku container:release web`<br/>
+
+## Reference
+https://devcenter.heroku.com/ja/articles/container-registry-and-runtime<br/>
+https://qiita.com/fuku_tech/items/dc6b568f7f34df10cae7
