@@ -34,6 +34,10 @@ DB_PASSWORD<br/>
 DB_HOST<br/>
 DB_DATABASE ※This should be mysql2<br/>
 
+Add these codes to production.rb file.<br/>
+`config.assets.compile = true`<br/>
+`config.assets.initialize_on_precompile=false`<br/>
+
 ### execute migration<br/>
 `heroku run rails db:migrate RAILS_ENV=production`<br/>
 
