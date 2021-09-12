@@ -24,7 +24,7 @@ production:<br/>
 
 ### Set up Heroku env variables as well.<br/>
 We can check Heroku variables using this command.<br/>
-`heroku config`
+`heroku config`<br/>
 CLEARDB_DATABASE_URL: mysql://<username>:<password>@<host name>/<database name>?reconnect=true<br/>
 I needed to set the following variables.<br/>
 DATABASE_URL<br/>
