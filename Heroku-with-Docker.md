@@ -14,7 +14,7 @@ It takes much time(more than 30 minutes)<br/>
 
 `heroku container:release web`<br/>
 
-Edit database.yml file<br/>
+### Edit database.yml file<br/>
 production:<br/>
     <<: *default<br/>
     database: <%= ENV['DB_DATABASE'] %><br/>
@@ -22,7 +22,7 @@ production:<br/>
     username: <%= ENV['DB_USERNAME'] %><br/>
     password: <%= ENV['DB_PASSWORD'] %><br/>
 
-Set up Heroku env variables as well.<br/>
+### Set up Heroku env variables as well.<br/>
 CLEARDB_DATABASE_URL: mysql://<username>:<password>@<host name>/<database name>?reconnect=true<br/>
 I needed to set the following variables.<br/>
 DATABASE_URL<br/>
@@ -32,7 +32,7 @@ DB_PASSWORD<br/>
 DB_HOST<br/>
 DB_DATABASE ※This should be mysql2<br/>
 
-execute migration<br/>
+### execute migration<br/>
 `heroku run rails db:migrate RAILS_ENV=production`<br/>
 
 ## How to avoid blocked host error<br/>
