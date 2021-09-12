@@ -40,5 +40,9 @@ I added this script in `config/environments/development.rb`<br/>
 `config.hosts << "book-share-app-api.herokuapp.com"`<br/>
 
 ## Reference
+Container Registry および Runtime (Docker デプロイ)<br/>
 https://devcenter.heroku.com/ja/articles/container-registry-and-runtime<br/>
-https://qiita.com/fuku_tech/items/dc6b568f7f34df10cae7
+DockerでRailsの環境構築してHerokuへデプロイする<br/>
+https://qiita.com/fuku_tech/items/dc6b568f7f34df10cae7<br/>
+Herokuへのデプロイ方法【Heroku+Rails+MySQL】<br/>
+https://qiita.com/murakami-mm/items/9587e21fc0ed57c803d0<br/>
