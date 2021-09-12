@@ -23,6 +23,8 @@ production:<br/>
     password: <%= ENV['DB_PASSWORD'] %><br/>
 
 ### Set up Heroku env variables as well.<br/>
+We can check Heroku variables using this command.<br/>
+`heroku config`
 CLEARDB_DATABASE_URL: mysql://<username>:<password>@<host name>/<database name>?reconnect=true<br/>
 I needed to set the following variables.<br/>
 DATABASE_URL<br/>
