@@ -1,3 +1,5 @@
+## I removed comment out `require "sprockets/railtie”`
+
 ## Edit production.rb file
 config/environments/production.rb<br/>
 `config.require_master_key = true`<br/>
