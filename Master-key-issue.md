@@ -1,3 +1,10 @@
-## create master key
+## Edit production.rb file
+config/environments/production.rb<br/>
+`config.require_master_key = true`<br/>
+
+## Set up RAILS_MASTER_KEY and SECRET_KEY_BASE on Heroku environment variables
+https://qiita.com/NaokiIshimura/items/2a179f2ab910992c4d39#%E7%92%B0%E5%A2%83%E5%A4%89%E6%95%B0rails_master_key<br/>
+
+## create master key ※I'm not sure whether this is needed or not.
 ` heroku run -a your_app_name -e EDITOR=vim rails credentials:edit`<br/>
 https://teratail.com/questions/237947
