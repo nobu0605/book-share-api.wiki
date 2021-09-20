@@ -1,6 +1,7 @@
 ## I removed comment out
 config/application.rb<br/>
 `require "sprockets/railtie”`
+https://qiita.com/_y_s_k_w/items/5f42a4f66de5c3d07fe6
 
 ## I made this library version down
 Gemfile.lock
