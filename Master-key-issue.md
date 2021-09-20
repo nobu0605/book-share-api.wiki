@@ -4,7 +4,7 @@ config/application.rb<br/>
 https://qiita.com/_y_s_k_w/items/5f42a4f66de5c3d07fe6
 
 ## I made this library version down
-Gemfile.lock
+Gemfile.lock<br/>
 `sprockets (3.7.2)`<br/>
 https://qiita.com/sasakura_870/items/106484f88c857bd9563e
 
