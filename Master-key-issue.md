@@ -8,3 +8,6 @@ https://qiita.com/NaokiIshimura/items/2a179f2ab910992c4d39#%E7%92%B0%E5%A2%83%E5
 ## create master key ※I'm not sure whether this is needed or not.
 ` heroku run -a your_app_name -e EDITOR=vim rails credentials:edit`<br/>
 https://teratail.com/questions/237947
+
+## Refference
+https://qiita.com/NaokiIshimura/items/2a179f2ab910992c4d39
