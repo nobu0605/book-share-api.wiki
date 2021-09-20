@@ -1,4 +1,6 @@
-## I removed comment out `require "sprockets/railtie”`
+## I removed comment out
+config/application.rb<br/>
+`require "sprockets/railtie”`
 
 ## Edit production.rb file
 config/environments/production.rb<br/>
