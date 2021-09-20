@@ -2,6 +2,10 @@
 config/application.rb<br/>
 `require "sprockets/railtie”`
 
+## I made this library version down
+Gemfile.lock
+`sprockets (3.7.2)`
+
 ## Edit production.rb file
 config/environments/production.rb<br/>
 `config.require_master_key = true`<br/>
