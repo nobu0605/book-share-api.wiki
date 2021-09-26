@@ -1,0 +1,1 @@
+https://dev.classmethod.jp/articles/ruby-on-rails_image_controller/
